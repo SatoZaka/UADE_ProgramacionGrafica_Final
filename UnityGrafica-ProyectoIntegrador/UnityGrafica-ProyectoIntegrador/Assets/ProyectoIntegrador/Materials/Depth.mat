@@ -23,6 +23,10 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _TextureSample0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _TextureSample1:
         m_Texture: {fileID: 2800000, guid: e28dc97a9541e3642a48c0e3886688c5, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -34,13 +38,18 @@ Material:
     m_Ints: []
     m_Floats:
     - _EdgeLength: 2
+    - _TrailFrequency: 1
     - _TrailFrequency1: 1
+    - _TrailLength: 0
     - _TrailLength1: 0
+    - _TrailWidth: 0
     - _TrailWidth1: 1
     - _WaveScale: 4
     - _WaveScale1: 4
     - __dirty: 0
     m_Colors:
+    - _BoatDirection: {r: 1, g: 0, b: 0, a: 0}
     - _BoatDirection1: {r: 1, g: 0, b: 0, a: 0}
+    - _TailPosition: {r: -1.9873377, g: 0.69000006, b: -1.6553453, a: 0}
     - _TailPosition1: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []

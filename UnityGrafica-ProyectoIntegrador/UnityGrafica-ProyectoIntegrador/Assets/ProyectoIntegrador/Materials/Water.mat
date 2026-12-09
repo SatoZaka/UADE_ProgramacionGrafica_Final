@@ -53,6 +53,6 @@ Material:
     m_Colors:
     - _BoatDirection: {r: -0.5, g: 0, b: -0.5, a: 0}
     - _FoamAlbedo: {r: 0.74056596, g: 0.74056596, b: 1, a: 1}
-    - _TailPosition: {r: 1.73, g: 0, b: 2, a: 0}
+    - _TailPosition: {r: -1.9873377, g: 0.69000006, b: -1.6553453, a: 0}
     - _WaterAlbedo: {r: 0, g: 0, b: 1, a: 1}
   m_BuildTextureStacks: []
