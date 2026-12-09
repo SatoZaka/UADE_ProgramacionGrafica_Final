@@ -30,7 +30,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Scale: 42.27
-    - __dirty: 0
+    - __dirty: 1
     m_Colors:
     - _Color0: {r: 0, g: 0.010721171, b: 0.3018867, a: 0}
     - _Color1: {r: 0, g: 0.5377357, b: 0.07637315, a: 0}

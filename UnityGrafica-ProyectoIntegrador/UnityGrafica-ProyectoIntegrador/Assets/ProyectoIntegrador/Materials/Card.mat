@@ -39,6 +39,6 @@ Material:
     m_Floats:
     - _Float0: 1
     - _Float1: 0.287
-    - __dirty: 0
+    - __dirty: 1
     m_Colors: []
   m_BuildTextureStacks: []
